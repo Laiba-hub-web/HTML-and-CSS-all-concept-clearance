@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Grid Dashboard</title>
+    <style>
+        *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.dashboard{
+    display: grid;
+    grid-template-areas:
+    "header header"
+    "sidebar content"
+    "footer footer";
+    grid-template-columns: 220px 1fr;
+    grid-template-rows: 70px 1fr 50px;
+    height: 100vh;
+}
+
+/* Header */
+.header{
+    grid-area: header;
+    background: #2c3e50;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+    font-size: 20px;
+}
+
+/* Sidebar */
+.sidebar{
+    grid-area: sidebar;
+    background: #34495e;
+    color: white;
+    padding: 20px;
+}
+
+.sidebar ul{
+    list-style: none;
+}
+
+.sidebar li{
+    padding: 10px 0;
+    cursor: pointer;
+}
+
+/* Main Content */
+.content{
+    grid-area: content;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.card{
+    background: #ecf0f1;
+    padding: 30px;
+    text-align: center;
+    font-size: 18px;
+    border-radius: 8px;
+}
+
+/* Footer */
+.footer{
+    grid-area: footer;
+    background: #2c3e50;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+    </style>
+</head>
+<body>
+
+<div class="dashboard">
+
+    <header class="header">Dashboard</header>
+
+    <aside class="sidebar">
+        <ul>
+            <li>Home</li>
+            <li>Users</li>
+            <li>Reports</li>
+            <li>Settings</li>
+        </ul>
+    </aside>
+
+    <main class="content">
+        <div class="card">Users</div>
+        <div class="card">Sales</div>
+        <div class="card">Orders</div>
+        <div class="card">Revenue</div>
+    </main>
+
+    <footer class="footer">© 2026 Dashboard</footer>
+
+</div>
+
+</body>
+</html>

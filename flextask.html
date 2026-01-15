@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Flexbox Mini Project</title>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f6f8;
+    padding: 40px;
+}
+
+.title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* FLEX CONTAINER */
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* FLEX ITEMS */
+.card {
+    background: white;
+    width: 280px;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+
+    /* Flexbox inside card */
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.card h2 {
+    color: #333;
+}
+
+.card p {
+    color: #666;
+    flex-grow: 1;
+}
+
+.card button {
+    padding: 10px;
+    border: none;
+    background: #007bff;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.card button:hover {
+    background: #0056b3;
+}
+
+    </style>
+</head>
+<body>
+
+    <h1 class="title">Our Services</h1>
+
+    <div class="container">
+        <div class="card">
+            <h2>Web Design</h2>
+            <p>Modern and responsive website designs.</p>
+            <button>Read More</button>
+        </div>
+
+        <div class="card">
+            <h2>Development</h2>
+            <p>Fast, secure and scalable web apps.</p>
+            <button>Read More</button>
+        </div>
+
+        <div class="card">
+            <h2>SEO</h2>
+            <p>Improve your website ranking on Google.</p>
+            <button>Read More</button>
+        </div>
+    </div>
+
+</body>
+</html>

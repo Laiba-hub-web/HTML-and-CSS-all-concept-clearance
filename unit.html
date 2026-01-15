@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        html{
+            font-size: 20px;
+        }
+        section{
+            height: 200px;
+            width: 100%;
+            background-color: bisque;
+        }
+
+
+        .pixel{
+            height: 100px;
+            width: 100px;
+            background-color: aqua;
+        }
+        .parent{
+            height: 100px;
+            width: 100%;
+            background-color: aqua;
+        }
+        .child{
+            height: 50%;
+            width: 50%;
+            background-color: black;
+        }
+        .rem{
+            font-size: 2rem;
+            background-color: rgb(195, 157, 230);
+        }
+        .p_em{
+            font-size: 20px;
+        }
+        .em{
+            font-size: 1em;
+        }
+
+
+
+        .box{
+            height: 100px;
+            width: 100px;
+            background-color: black;
+            /* visibility: hidden; */
+            /* display: none; */
+            background-color: rgba(255, 0, 0, 0.3);
+
+        }
+    </style>
+</head>
+<body>
+    
+<section>
+    <h2>pixel</h2>
+    <div class="pixel">
+        Pixel gives the fixed height and width or size
+    </div>
+</section>
+
+<section>
+    <h2>%</h2>
+    <div class="parent">
+        <div class="child">
+
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>rem</h2>
+    <div class="rem">
+        This is relative to the font size of root element
+    </div>
+</section>
+
+
+<section>
+    <h2>em</h2>
+    <div class="p_em">
+ <div class="em">
+    fONT SIZE RELATIVE TO PARENT
+
+    </div>
+    </div>
+   
+</section>
+
+
+
+
+// visibility
+
+<div class="box">
+
+</div>
+
+
+
+
+
+
+
+</body>
+</html>

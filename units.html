@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CSS Units – All in One Page</title>
+
+<style>
+/* ROOT SIZE (for rem) */
+html {
+  font-size: 16px;
+}
+
+/* BASIC RESET */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 1rem;
+  background: #f5f5f5;
+}
+
+/* SECTION STYLE */
+.section {
+  margin-bottom: 2rem;
+  padding: 1rem;
+  background: white;
+  border-radius: 8px;
+}
+
+/* px example */
+.px-box {
+  width: 200px;
+  height: 50px;
+  background: #ffb3b3;
+}
+
+/* % example */
+.percent-parent {
+  width: 100%;
+  background: #ddd;
+}
+.percent-child {
+  width: 50%;
+  height: 40px;
+  background: #8fd3f4;
+}
+
+/* em example */
+.em-parent {
+  font-size: 20px;
+}
+.em-text {
+  font-size: 2em;
+}
+
+/* rem example */
+.rem-text {
+  font-size: 1.5rem;
+}
+
+/* vw & vh example */
+.vw-text {
+  font-size: 25vw;
+}
+.vh-box {
+  height: 10vh;
+  background: #baffc9;
+}
+
+
+</style>
+</head>
+
+<body>
+
+<h1>CSS Units – All in One Page</h1>
+
+<div class="section">
+  <h2>1️⃣ px (Fixed)</h2>
+  <div class="px-box">200px width</div>
+</div>
+
+<div class="section">
+  <h2>2️⃣ % (Parent based)</h2>
+  <div class="percent-parent">
+    <div class="percent-child">50%</div>
+  </div>
+</div>
+
+<div class="section em-parent">
+  <h2>3️⃣ em (Parent font size)</h2>
+  <p class="em-text">This is 2em (2 × 20px = 40px)</p>
+</div>
+
+<div class="section">
+  <h2>4️⃣ rem (Root font size ⭐ Best)</h2>
+  <p class="rem-text">This is 1.5rem (1.5 × 16px = 24px)</p>
+</div>
+
+<div class="section">
+  <h2>5️⃣ vw (Viewport Width)</h2>
+  <p class="vw-text">Resize screen</p>
+</div>
+
+<div class="section">
+  <h2>6️⃣ vh (Viewport Height)</h2>
+  <div class="vh-box">20vh height</div>
+</div>
+
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .box {
+    width: 150px;
+    height: 150px;
+    position: absolute;
+    /* top: 50px;
+    left: 50px; */
+    color: white;
+    font-size: 20px;
+    /* display: flex;
+    align-items: center;
+    justify-content: center; */
+}
+
+.red {
+    background: red;
+    z-index: 1;
+}
+
+.blue {
+    background: blue;
+    /* top: 90px;
+    left: 90px; */
+    z-index: 2;
+    top:100px ;
+    left: 100px;
+}
+
+.green {
+    background: green;
+    /* top: 130px;
+    left: 130px; */
+    z-index: 3;
+    top: 120px;
+    left: 120px;
+}
+
+    </style>
+</head>
+<body>
+    
+<div class="box red">Red</div>
+<div class="box blue">Blue</div>
+<div class="box green">Green</div>
+
+
+</body>
+</html>
